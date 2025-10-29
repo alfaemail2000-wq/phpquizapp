@@ -1,0 +1,17 @@
+{
+    "name": "alfa/php-day7",
+    "type": "project",
+    "license": "mit",
+    "autoload": {
+        "psr-4": {
+            "Alfa\\PhpDay7\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Vadym"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {}
+}
